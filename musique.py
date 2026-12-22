@@ -1,3 +1,6 @@
+from models.composite import Composite
+from models.chanson import Chanson
+
 class Album(Composite):
     def __init__(self, titre: str, artiste: str):
         super().__init__()

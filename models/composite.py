@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 from composant import ComposantAudio
+from musique import Musique
 # ============================================================
 # COMPOSITE — classe de base des composites (Composite)
 # ============================================================

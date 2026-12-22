@@ -1,4 +1,5 @@
 from abc import ABC, abstractmethod
+from composant import ComposantAudio
 
 # ============================================================
 # CHANSON — feuille (Leaf)
